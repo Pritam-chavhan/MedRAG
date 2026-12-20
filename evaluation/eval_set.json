@@ -1,0 +1,15 @@
+[
+ {"id":"M1","domain":"malaria","question":"What is the recommended malaria vaccine schedule?","expected_pages":[15,154,155,156]},
+ {"id":"M2","domain":"malaria","question":"What does the WHO guideline recommend for diagnosing malaria?","expected_pages":[164,166]},
+ {"id":"M3","domain":"malaria","question":"How is hyperparasitaemia defined in malaria?","expected_pages":[190,191]},
+ {"id":"M4","domain":"malaria","question":"What are spatial emanators and what does WHO recommend about their use?","expected_pages":[86,87]},
+ {"id":"M5","domain":"malaria","question":"What evidence supports the use of malaria vaccines?","expected_pages":[153,157,159,161,162]},
+ {"id":"H1","domain":"heart_failure","question":"What are the recommendations for ARNI, ACE inhibitors and ARBs in HFrEF?","expected_pages":[34]},
+ {"id":"H2","domain":"heart_failure","question":"Which beta blockers are recommended for patients with HFrEF?","expected_pages":[37]},
+ {"id":"H3","domain":"heart_failure","question":"When are MRAs recommended in patients with HFrEF?","expected_pages":[37,38]},
+ {"id":"H4","domain":"heart_failure","question":"What are the recommendations for SGLT2 inhibitors in symptomatic chronic HFrEF?","expected_pages":[38]},
+ {"id":"H5","domain":"heart_failure","question":"What safety considerations apply to MRA use in HFrEF?","expected_pages":[37,38]},
+ {"id":"H6","domain":"heart_failure","question":"What does the guideline say about amlodipine or felodipine in patients with HFrEF, and what did PRAISE trials show?","expected_pages":[42],"note":"targets page recovered in v2"},
+ {"id":"H7","domain":"heart_failure","question":"When is transcatheter edge-to-edge repair (TEER) considered for secondary mitral regurgitation in heart failure?","expected_pages":[53],"note":"targets page recovered in v2"},
+ {"id":"H8","domain":"heart_failure","question":"What palliative and supportive care needs do patients with heart failure and their families have?","expected_pages":[88],"note":"targets page recovered in v2"}
+]
