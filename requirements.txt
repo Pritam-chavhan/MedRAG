@@ -1,0 +1,7 @@
+numpy==2.4.6
+rank-bm25==0.2.2
+sentence-transformers==5.7.0
+google-genai==2.34.0
+pymupdf==2.3
+tiktoken==0.14.0
+langchain-text-splitters==1.2.0

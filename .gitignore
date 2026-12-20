@@ -1,0 +1,36 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Original guideline documents
+data/raw/*.pdf
+
+# Extracted guideline content
+data/processed/*.jsonl
+
+# Generated retrieval artifacts
+models/
+vectorstore/
+
+# Local backups
+*.bak
+
+# Evaluation output (regenerate with evaluate.py)
+evaluation/results_*.json
