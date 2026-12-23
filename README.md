@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="MedRAG. Searches 616 pages of malaria and heart-failure guidelines, then cites the page or says it doesn't know.">
+
 # MedRAG
 
 MedRAG is a command-line evidence assistant for two clinical practice guidelines. It finds the passages that answer a question, combines keyword and meaning-based search, reranks the results, and writes an answer that uses only those passages and cites the source document and PDF page. When the retrieved passages don't support an answer, it says so.
