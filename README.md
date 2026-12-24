@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 640px)" srcset="docs/banner-phone.svg"><img src="docs/banner.svg" width="100%" alt="MedRAG, a command-line tool. Searches 616 pages of clinical guidelines and cites the page it used."></picture>
+<picture><source media="(max-width: 640px)" srcset="docs/banner-phone.svg"><img src="docs/banner.svg" width="100%" alt="MedRAG. 616 pages. It finds the one that answers you. Searches two clinical guidelines, cites the page, or says it doesn't know."></picture>
 
 # MedRAG
 
