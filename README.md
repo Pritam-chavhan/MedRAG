@@ -1,4 +1,4 @@
-<img src="docs/banner.svg" width="100%" alt="MedRAG. Searches 616 pages of malaria and heart-failure guidelines, then cites the page or says it doesn't know.">
+<picture><source media="(max-width: 640px)" srcset="docs/banner-phone.svg"><img src="docs/banner.svg" width="100%" alt="MedRAG, a command-line tool. Searches 616 pages of clinical guidelines and cites the page it used."></picture>
 
 # MedRAG
 
@@ -15,19 +15,9 @@ MedRAG is a command-line evidence assistant for two clinical practice guidelines
 
 ## How it works
 
-```
-PDFs ──► page text (PyMuPDF) ──► token-aware chunks (700 tokens, 100 overlap)
-                                   │
-                 ┌─────────────────┴─────────────────┐
-          sentence embeddings                  BM25 keyword index
-                 └──────── domain filter ────────────┘
-                                   │
-                    Reciprocal Rank Fusion (k = 60)
-                                   │
-                        cross-encoder reranking
-                                   │
-            grounded answer with document + page citations
-```
+<picture><source media="(max-width: 640px)" srcset="docs/architecture-phone.svg"><img src="docs/architecture.svg" width="100%" alt="Two PDFs become page text and 700-token chunks with 100 tokens of overlap. A question gets a domain check, keyword and embedding search, Reciprocal Rank Fusion, and cross-encoder reranking to five passages. Gemini then answers with citations or says the evidence is insufficient."></picture>
+
+The PDFs are split into 700-token chunks with 100 tokens of overlap, so a sentence at a boundary appears in both.
 
 1. **Domain detection:** the question is compared with short descriptions of each guideline. If neither is a clear match, MedRAG reports the domain as unclear instead of guessing.
 2. **Hybrid retrieval:** semantic search (`all-MiniLM-L6-v2`, normalized dot product) and BM25 each return their top candidates within the detected domain.
